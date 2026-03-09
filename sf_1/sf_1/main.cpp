@@ -2,7 +2,10 @@
 
 #include <iostream>
 #include <algorithm>
-void SelectionSort(int arr[], int n)//把仓库数据 按从小到大排序
+#include "Student.h"
+
+template <typename T>
+void SelectionSort(T arr[], int n)//把仓库数据 按从小到大排序
 {
 	for (int i = 0; i < n; i++)
 	{
@@ -18,17 +21,18 @@ void SelectionSort(int arr[], int n)//把仓库数据 按从小到大排序
 	}
 }
 
-void Print(int arr[], int n)
+template <typename T>
+void Print(T arr[], int n)
 {
 	for (int i = 0; i < n; i++)
 	{
-		std::cout << arr[i] << " ";
+		std::cout << arr[i];
 	}
 }
 
 int main()
 {
-	int arr[] = { 10, 4, 7, 8, 3, 6, 2 };
+	Student arr[] = { {"d", 1}, {"a", 2}, {"c", 6}, {"b", 9} };
 	int n = sizeof(arr) / sizeof(arr[0]);
 	SelectionSort(arr, n);
 	Print(arr, n);
