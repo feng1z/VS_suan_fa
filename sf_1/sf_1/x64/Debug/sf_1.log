@@ -1,2 +1,5 @@
 ﻿  main.cpp
+E:\VS_suan_fa\VS_suan_fa\sf_1\sf_1\SortTestHelper.h(13,13): warning C4244: “参数”: 从“time_t”转换到“unsigned int”，可能丢失数据
+  (编译源文件“main.cpp”)
+  
   sf_1.vcxproj -> E:\VS_suan_fa\VS_suan_fa\sf_1\x64\Debug\sf_1.exe

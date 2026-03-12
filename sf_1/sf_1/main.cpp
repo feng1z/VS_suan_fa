@@ -3,9 +3,10 @@
 #include <iostream>
 #include <algorithm>
 #include "Student.h"
+#include "SortTestHelper.h"
 
 template <typename T>
-void SelectionSort(T arr[], int n)//把仓库数据 按从小到大排序
+void selectionSort(T arr[], int n)//把仓库数据 按从小到大排序
 {
 	for (int i = 0; i < n; i++)
 	{
@@ -21,20 +22,23 @@ void SelectionSort(T arr[], int n)//把仓库数据 按从小到大排序
 	}
 }
 
-template <typename T>
-void Print(T arr[], int n)
-{
-	for (int i = 0; i < n; i++)
-	{
-		std::cout << arr[i];
-	}
-}
+
 
 int main()
 {
-	Student arr[] = { {"d", 1}, {"a", 2}, {"c", 6}, {"b", 9} };
-	int n = sizeof(arr) / sizeof(arr[0]);
-	SelectionSort(arr, n);
-	Print(arr, n);
+	/*Student arr1[] = { {"d", 1}, {"a", 2}, {"c", 6}, {"b", 9} };
+	int n1 = sizeof(arr1) / sizeof(arr1[0]);
+	selectionSort(arr1, n1);
+	printArray(arr1, n1);*/
+
+
+	/*std::cout << "---------------------------------" << std::endl;*/
+
+	int n2 = 100;
+	int* arr2 = SortTestHelper::generateRandomArray(n2, 0, n2);
+	selectionSort(arr2, n2);
+	SortTestHelper::printArray(arr2, n2);
+
+	delete[] arr2;
 	std::cin.get();
 }
