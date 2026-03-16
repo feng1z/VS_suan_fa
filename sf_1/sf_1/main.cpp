@@ -1,5 +1,8 @@
 //Selection Sort选择排序
 
+//追求排序完成后的最终形态
+//例如：最终数列的第一个数是什么，就把它找出来移到第一个位置
+
 #include <iostream>
 #include <algorithm>
 #include "Student.h"
